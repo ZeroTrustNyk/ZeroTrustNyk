@@ -36,30 +36,20 @@ I'm a **hands-on learner** who enjoys solving real-world problems through **labs
 ## 🌱 What I'm Learning
 - Cybersecurity fundamentals
 - Forensic workflows & investigation techniques
-- Python scripting for security tasks
-- AWS & Azure cloud tools
+- CompTia Security + & TryHackMe
+- Ethical Hacking
 
 ---
 
 ## 🤝 What I'm Looking For
 - Beginner to intermediate level collaboration on:
   - Security projects
-  - CTF Challenges
+  - Hands on Experiences
   - Cloud & Forensics labs
 - Mentorship and resources in **Cloud Security Engineering** & **Digital Forensics**
 
 ---
 
-## 💬 Ask Me About
-- 🔍 TryHackMe
-- 🌐 NMAP, Wireshark
-- 🧠 Basic Ethical Hacking
-- ☁️ Cloud Security Setups
-
----
-
-## 📫 How to Reach Me
-📧 Email: [soupercyb17@gmail.com](mailto:soupercyb17@gmail.com)
 
 ---
 
