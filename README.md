@@ -6,7 +6,7 @@
 <br/>
 
 <!-- Quick Neon Social & Portfolio Links -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-9D00FF?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in//nicole-c-587b93272/](https://www.linkedin.com/in/nicole-c-587b93272/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-9D00FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicole-c-587b93272/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-00E5FF?style=for-the-badge&logo=tryhackme&logoColor=000000)](https://tryhackme.com/p/YOUR-THM-HANDLE)
 [![Instagram](https://img.shields.io/badge/Instagram-FF007F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/zerotrustnyk)
 
@@ -42,10 +42,10 @@ This space is my digital lab—documenting everything I’m building across my I
 
 ### 🕹️ What I'm Currently Working On
 
-* 🔐 **TryHackMe Labs & Write-Ups:** Diving deep into cybersecurity fundamentals, digital forensics investigations, and documenting room walkthroughs right here on GitHub.
-* ☁️ **Azure Security & AI:** Applying my cloud and AI fundamentals to hands-on security setups and real-world IT support scenarios during my apprenticeship.
-* 💻 **Coding for Security:** Building practical Python and scripting skills to automate tasks and understand how systems work under the hood.
-* 📚 **Next Target:** Prepping for **CompTIA Security+**.
+- 🔐 **TryHackMe Labs & Write-Ups:** Diving deep into cybersecurity fundamentals, digital forensics investigations, and documenting room walkthroughs right here on GitHub.
+- ☁️ **Azure Security & AI:** Applying my cloud and AI fundamentals to hands-on security setups and real-world IT support scenarios during my apprenticeship.
+- 💻 **Coding for Security:** Building practical Python and scripting skills to automate tasks and understand how systems work under the hood.
+- 📚 **Next Target:** Prepping for **CompTIA Security+**.
 
 ---
 
@@ -53,9 +53,9 @@ This space is my digital lab—documenting everything I’m building across my I
 
 > *Links ready for your upcoming TryHackMe write-ups and apprenticeship notes:*
 
-* **[🕵🏽‍♀️ Digital Forensics & TryHackMe Write-Ups](https://github.com/zerotrustnyk)** — *Step-by-step investigation notes, tool breakdowns, and room solutions.*
-* **[☁️ Azure & AI Study Lab](https://github.com/zerotrustnyk)** — *Hands-on cloud security labs, architecture notes, and AI fundamentals.*
-* **[🐍 Coding & Scripting Playground](https://github.com/zerotrustnyk)** — *Beginner-to-builder Python scripts and networking exercises.*
+- **[🕵🏽‍♀️ Digital Forensics & TryHackMe Write-Ups](https://github.com/zerotrustnyk)** — *Step-by-step investigation notes, tool breakdowns, and room solutions.*
+- **[☁️ Azure & AI Study Lab](https://github.com/zerotrustnyk)** — *Hands-on cloud security labs, architecture notes, and AI fundamentals.*
+- **[🐍 Coding & Scripting Playground](https://github.com/zerotrustnyk)** — *Beginner-to-builder Python scripts and networking exercises.*
 
 ---
 
