@@ -6,7 +6,7 @@
 <br/>
 
 <!-- Quick Neon Social & Portfolio Links -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-9D00FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-9D00FF?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in//nicole-c-587b93272/](https://www.linkedin.com/in/nicole-c-587b93272/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-00E5FF?style=for-the-badge&logo=tryhackme&logoColor=000000)](https://tryhackme.com/p/YOUR-THM-HANDLE)
 [![Instagram](https://img.shields.io/badge/Instagram-FF007F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/zerotrustnyk)
 
@@ -16,11 +16,11 @@
 
 ### 🌴 About Me: Choreography to Code
 
-I’m **Nykole**—an IT Apprentice based in England with proud **876 Jamaican roots** 🇯🇲, a love for 90s nostalgia, Reggaeton, Bashment, and R&B. 
+I’m **Nykole**—an IT Apprentice with proud **876 Jamaican roots** 🇯🇲, a love for 90s nostalgia, Reggaeton, Bashment, and R&B.
 
-People often ask how someone with a **dance background** ended up in tech. For me, both worlds run on the exact same things: **pattern recognition, discipline, rhythm, and creative problem-solving**. Whether breaking down complex choreography or tracing digital footprints in an investigation, it’s all about understanding how every move connects.
+People often ask how someone with a **dance background** ended up in tech. For me, both worlds run on the exact same things: **pattern recognition, discipline, and creative problem-solving**. Whether breaking down complex choreography or tracing digital footprints in an investigation, it’s all about understanding how every move connects.
 
-This space is my digital lab—documenting everything I’m building across my IT apprenticeship, cloud & AI bootcamps, and TryHackMe rooms so recruiters, peers, and fellow career-changers can follow my journey from the ground up.
+This space is my digital lab—documenting everything I’m building across my IT apprenticeship and TryHackMe rooms and more so recruiters, peers, and fellow career-changers can follow my journey from the ground up.
 
 ---
 
@@ -28,7 +28,6 @@ This space is my digital lab—documenting everything I’m building across my I
 
 #### 🏅 Certifications & Training
 ![Azure Fundamentals](https://img.shields.io/badge/Microsoft_Azure_Fundamentals-9D00FF?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![AI Fundamentals](https://img.shields.io/badge/Microsoft_AI_Fundamentals-00E5FF?style=for-the-badge&logo=openai&logoColor=000000)
 ![Cloud & Networking](https://img.shields.io/badge/Level_5_Cloud_%26_Networking-9D00FF?style=for-the-badge)
 ![Coding](https://img.shields.io/badge/Level_2_%26_3_Coding-FF007F?style=for-the-badge)
 ![Data Analysis](https://img.shields.io/badge/Level_2_Data_Analysis-00E5FF?style=for-the-badge)
